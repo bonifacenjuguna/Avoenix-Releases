@@ -9,8 +9,8 @@ Official Android application · Offline-first automation platform.
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material_3-18181B?style=flat-square&labelColor=3F3F46&logo=jetpackcompose&logoColor=4285F4)](https://developer.android.com/compose)
 [![Gradle](https://img.shields.io/badge/Gradle-8.14.3-18181B?style=flat-square&labelColor=3F3F46&logo=gradle&logoColor=02303A)](https://gradle.org/)
 
-[![Latest version](https://img.shields.io/badge/latest-v0.0.4-18181B?style=flat-square&labelColor=3F3F46)](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/tag/current)
-[![Download APK](https://img.shields.io/badge/Download-APK-18181B?style=flat-square&labelColor=3F3F46&logo=android&logoColor=3DDC84)](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.4.apk)
+[![Latest version](https://img.shields.io/badge/latest-v0.0.5-18181B?style=flat-square&labelColor=3F3F46)](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/tag/current)
+[![Download APK](https://img.shields.io/badge/Download-APK-18181B?style=flat-square&labelColor=3F3F46&logo=android&logoColor=3DDC84)](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.5.apk)
 [![Release notes](https://img.shields.io/badge/Release-notes-18181B?style=flat-square&labelColor=3F3F46)](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/tag/current)
 [![Source](https://img.shields.io/badge/Source-GitHub-18181B?style=flat-square&labelColor=3F3F46&logo=github&logoColor=white)](https://github.com/bonifacenjuguna/Avoenix)
 [![Manifest](https://img.shields.io/badge/Update-manifest-18181B?style=flat-square&labelColor=3F3F46)](https://raw.githubusercontent.com/bonifacenjuguna/Avoenix-Releases/main/version.json)
@@ -23,21 +23,21 @@ Official Android application · Offline-first automation platform.
 
 | | Release details |
 |---|---|
-| **Version** | **v0.0.4** |
-| Version code | 6 |
-| APK file | [Avoenix_v0.0.4.apk](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.4.apk) |
-| File size | 55.1 MB |
-| Published | 2026-12-08 07:13 UTC |
-| **Download** | **[Download latest APK](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.4.apk)** |
+| **Version** | **v0.0.5** |
+| Version code | 7 |
+| APK file | [Avoenix_v0.0.5.apk](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.5.apk) |
+| File size | 56.0 MB |
+| Published | 2026-12-14 18:46 UTC |
+| **Download** | **[Download latest APK](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/download/current/Avoenix_v0.0.5.apk)** |
 
-> The Flow Debugger: run a flow one step at a time, in a pretend screen or on the phone, and see exactly why it did what it did.
+> Two big things: the Advanced Logic Builder (combine checks, reuse them, and work values out; guide in [`docs/LOGIC.md`](docs/LOGIC.md)) and the **Scripting environment** (every flow can now be written as JavaScript; guide in [`docs/SCRIPTING.md`](docs/SCRIPTING.md)).
 
 ## SHA-256 checksum
 
 Copy the complete checksum directly from the code block.
 
 ```text
-6fb912f94db84740f792191b3c81e74984513cde291c4bf76709ee6838d3a547
+52c705607305ba284566412ed044e994eb2ea6fc62f9fcaa53fdadf6f5dd1d2f
 ```
 
 ### Verify the downloaded APK
@@ -45,19 +45,19 @@ Copy the complete checksum directly from the code block.
 **Windows · PowerShell**
 
 ```powershell
-(Get-FileHash .\Avoenix_v0.0.4.apk -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash .\Avoenix_v0.0.5.apk -Algorithm SHA256).Hash.ToLower()
 ```
 
 **Linux**
 
 ```bash
-sha256sum Avoenix_v0.0.4.apk
+sha256sum Avoenix_v0.0.5.apk
 ```
 
 **macOS**
 
 ```bash
-shasum -a 256 Avoenix_v0.0.4.apk
+shasum -a 256 Avoenix_v0.0.5.apk
 ```
 
 Compare the result with the checksum above before installing.
@@ -133,9 +133,9 @@ SHA-256  23:F7:7B:5B:13:C6:04:6C:1E:C8:63:FB:D8:9E:A3:CF:27:C6:4D:AA:F5:B7:CD:0D
 
 </details>
 
-## Release notes · v0.0.4
+## Release notes · v0.0.5
 
-[Read the v0.0.4 release notes and changelog](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/tag/current)
+[Read the v0.0.5 release notes and changelog](https://github.com/bonifacenjuguna/Avoenix-Releases/releases/tag/current)
 
 ## Need an older version?
 
